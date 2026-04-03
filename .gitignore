@@ -1,0 +1,26 @@
+# ============================================================
+# .gitignore cho dự án Quản lý Công việc 4.0 (PHP + MySQL)
+# ============================================================
+
+# Cấu hình database (chứa credentials - KHÔNG đẩy lên)
+api/config.php
+
+# Setup script (chạy 1 lần, sau đó xóa - KHÔNG đẩy lên)
+api/setup.php
+
+# Code cũ / deprecated
+app.js
+js/supabase.js
+
+# File test & tài liệu nội bộ (không đẩy lên)
+test_api.ps1
+*.docx
+*.xlsx
+*.pdf
+
+# Editor & OS
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
